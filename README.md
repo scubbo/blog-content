@@ -2,9 +2,12 @@
 
 * Install hugo (if you have set up your pi with [pi-tools](https://github.com/scubbo/pi-tools),
   this will already be done):
-  * `latestHugoVersion=$(curl -s https://api.github.com/repos/gohugoio/hugo/releases | jq -r '.[] | .tag_name' | perl -pe 's/^v//' | sort -V | tail -n 1)`
-  * `wget -q -O /tmp/hugo.deb https://github.com/gohugoio/hugo/releases/download/v${latestHugoVersion}/hugo_${latestHugoVersion}_Linux-ARM.deb`
-  * `sudo apt install /tmp/hugo.deb`
+  * Non-Nix:
+    * `latestHugoVersion=$(curl -s https://api.github.com/repos/gohugoio/hugo/releases | jq -r '.[] | .tag_name' | perl -pe 's/^v//' | sort -V | tail -n 1)`
+    * `wget -q -O /tmp/hugo.deb https://github.com/gohugoio/hugo/releases/download/v${latestHugoVersion}/hugo_${latestHugoVersion}_Linux-ARM.deb`
+    * `sudo apt install /tmp/hugo.deb`
+  * Nix:
+    `nix-shell`:
 * `git submodule init && git submodule update --recursive`
 
 # Use

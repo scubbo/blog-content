@@ -75,6 +75,15 @@ class TagsTest(unittest.TestCase):
             self.assertNotIn("/js/tags.js", page)
             self.assertNotIn("/css/tags.css", page)
 
+    def test_pages_offer_a_persistent_theme_preference(self):
+        page = (Path(self.output.name) / "index.html").read_text()
+        self.assertIn('id="theme-preference"', page)
+        self.assertIn('<option value="system">System</option>', page)
+        self.assertIn('<option value="light">Light</option>', page)
+        self.assertIn('<option value="dark">Dark</option>', page)
+        self.assertIn('/css/dark-mode.css', page)
+        self.assertIn('/js/theme-preference.js', page)
+
 
 @unittest.skipUnless(DRIVER, "geckodriver is required for browser tests")
 class TagsBrowserTest(TagsTest):
@@ -169,6 +178,48 @@ class TagsBrowserTest(TagsTest):
         self.assertTrue(self.displayed(self.element('[data-tag="homelab"]')))
         self.assertTrue(self.displayed(self.element('[data-tag="adguard"]')))
         self.assertFalse(self.displayed(self.element("#query")))
+
+    def test_theme_preference_can_be_selected_and_cleared(self):
+        self.start_browser()
+        self.command("POST", "/url", {"url": self.base})
+        preference = self.element("#theme-preference")
+        self.command("POST", f"/element/{preference}/value", {"text": "dark"})
+        self.assertEqual(
+            self.command("POST", "/execute/sync", {
+                "script": "return document.documentElement.dataset.theme;",
+                "args": [],
+            }),
+            "dark",
+        )
+        self.assertEqual(
+            self.command("POST", "/execute/sync", {
+                "script": "return localStorage.getItem('theme-preference');",
+                "args": [],
+            }),
+            "dark",
+        )
+        self.assertEqual(
+            self.command("POST", "/execute/sync", {
+                "script": "return getComputedStyle(document.body).backgroundColor;",
+                "args": [],
+            }),
+            "rgb(26, 26, 26)",
+        )
+        self.command("POST", f"/element/{preference}/value", {"text": "\ue011"})
+        self.assertEqual(
+            self.command("POST", "/execute/sync", {
+                "script": "return document.documentElement.dataset.theme;",
+                "args": [],
+            }),
+            None,
+        )
+        self.assertEqual(
+            self.command("POST", "/execute/sync", {
+                "script": "return localStorage.getItem('theme-preference');",
+                "args": [],
+            }),
+            None,
+        )
 
 
 if __name__ == "__main__":

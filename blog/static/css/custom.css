@@ -15,7 +15,7 @@ section.footnotes > *:first-child::before {
   content: 'Footnotes';
   font-family: 'Georgia', serif;
   margin: 10px 0;
-  color: #444;
+  color: var(--page-text);
   font-size: 25px;
 }
 
@@ -60,15 +60,14 @@ figcaption {
 }
 
 .styled-table tbody tr {
-    border-bottom: 1px solid #dddddd;
-    background-color: #d3d3d3;
+    border-bottom: 1px solid var(--border);
+    background-color: var(--subtle-background);
 }
 
 .styled-table tbody tr:nth-of-type(even) {
-    background-color: #f3f3f3;
+    background-color: var(--page-background);
 }
 
 .styled-table tbody tr:last-of-type {
     border-bottom: 2px solid #009879;
 }
-

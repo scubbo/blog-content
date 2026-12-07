@@ -1,0 +1,40 @@
+.tags-page {
+  max-width: 1160px;
+  margin: auto;
+  padding: 0 32px 40px;
+  color: #24282b;
+}
+
+.tags-intro { padding: 68px 0 38px; }
+.tags-eyebrow { color: #587ca0; font-size: 11px; font-weight: 800; letter-spacing: .16em; margin: 0 0 14px; }
+.tags-eyebrow span { color: #b1bac0; margin: 0 5px; }
+.tags-intro h2 { font-size: clamp(40px, 6vw, 68px); letter-spacing: -.05em; line-height: 1; margin: 0 0 18px; font-weight: 600; }
+.tags-intro h2 span { color: #5983a9; }
+.tags-intro p:not(.tags-eyebrow) { margin: 0; color: #747c81; font-size: 16px; }
+.tags-search { margin: 0 0 26px; max-width: 500px; }
+.tags-search[hidden] { display: none; }
+.tags-search label { display: block; font-size: 12px; font-weight: 700; margin-bottom: 8px; }
+.tags-search input { box-sizing: border-box; width: 100%; padding: 13px 15px; border: 1px solid #ced8d8; border-radius: 5px; background: white; color: #24282b; font: inherit; font-size: 14px; }
+.tags-search input:focus-visible, .tag-tile:focus-visible { outline: 3px solid #3679ca; outline-offset: 3px; }
+.tag-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.tag-tile { display: flex; flex-direction: column; min-height: 142px; padding: 20px; background: white; border: 1px solid #e0e5e3; border-radius: 6px; color: inherit; text-decoration: none; }
+.tag-tile[hidden] { display: none; }
+.tag-tile:hover { border-color: #9bb2c0; }
+.tag-hash { color: #7098b3; font-size: 18px; font-weight: 600; line-height: 1; }
+.tag-tile strong { margin: 16px 0; overflow-wrap: anywhere; }
+.tag-tile-bottom { color: #879195; font-size: 12px; margin-top: auto; display: flex; justify-content: space-between; }
+.tag-tile-bottom b { color: #6c8da3; margin-left: 18px; }
+.empty { color: #707a7d; padding: 20px 0; }
+.empty:empty { display: none; }
+
+@media (max-width: 760px) {
+  .tags-page { padding: 0 20px 40px; }
+  .tags-intro { padding: 48px 0 38px; }
+  .tag-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 480px) {
+  .tag-grid { grid-template-columns: 1fr; }
+  .tag-tile { min-height: 112px; }
+  .tag-tile strong { margin: 10px 0; }
+}

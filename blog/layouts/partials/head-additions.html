@@ -11,6 +11,10 @@
 <!-- https://stackoverflow.com/a/70385342/1040915 -->
 <script src="/js/custom.js" defer></script>
 <link rel="stylesheet" href="/css/custom.css">
+{{ if and (eq .Kind "taxonomy") (eq .Data.Plural "tags") }}
+<link rel="stylesheet" href="/css/tags.css">
+<script src="/js/tags.js" defer></script>
+{{ end }}
 <!-- https://mertbakir.gitlab.io/hugo/math-typesetting-in-hugo/ -->
 {{ if .Params.math }}{{ partial "helpers/katex.html" . }}{{ end }}
 <script defer data-domain="blog.scubbo.org" src="https://tracking.scubbo.org/js/plausible.js"></script>
@@ -21,4 +25,3 @@
 {{ with .OutputFormats.Get "rss" -}}
   {{ printf `<link rel=%q type=%q href=%q title=%q>` .Rel .MediaType.Type .Permalink site.Title | safeHTML }}
 {{ end }}
-

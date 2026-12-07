@@ -17,3 +17,9 @@ This top-level directory is just for package metadata, `README.md`, etc.
 
 * To create a new post, run `hugo new posts/<name>.md` (or, run `np.sh <name>` _from the root directory_)
 * To start a local server to check how it looks, run `hugo server` (with `-D` to show drafts)
+
+# Testing
+
+Run `python3 -m unittest discover -s tests -v` from the repository root. The
+tests require Hugo; the browser tests also require Firefox and geckodriver.
+Set `HUGO` or `GECKODRIVER` to the executable path if either is not on `PATH`.

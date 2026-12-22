@@ -1,7 +1,6 @@
 ---
 title: "Ultimate Showdown of Ultimate Magic"
 date: 2026-12-22T13:38:09-08:00
-draft: true
 tags:
   - MTG
 

@@ -128,7 +128,7 @@ Kinda interested in trying some of this modern Romantasy that the Internet has s
 * The Last Graduate - 11-30 -> 12-11
 * The Golden Enclaves - 12-12 -> 12-22
 
-I can't now find the post, but I saw this pitched on social media as "_A Capitalism-Is-The-Bad-Guy story which spends three whole books building up a magic system just consistent-enough so that you can understand quite what a monumental undertaking a particular feat is_". As a fan of Brennan Lee Mulligan and Brandon Sanderson, this was too tempting to resist.
+I can't now find the post[^scholomance-recommendation], but I saw this pitched on social media as "_A Capitalism-Is-The-Bad-Guy story which spends three whole books building up a magic system just consistent-enough so that you can understand quite what a monumental undertaking a particular feat is_". As a fan of Brennan Lee Mulligan and Brandon Sanderson, this was too tempting to resist.
 
 I loved it! The comparison with Branderson isn't quite apt - the magic system isn't _purely_ vibes, but it's much more metaphorical than Brando's crunchily-defined systems - but it leant into the emotional vibes that much harder. I was genuinely teary-eyed at the end of the second book, and I raised eyebrows in horrified surprise repeatedly in book three. Highly recommended, and I'm looking forward to the Temeraire series.
 
@@ -197,4 +197,5 @@ Unlike [last year]({{< ref "/posts/2024-wrap-up-books" >}}#articles), I actually
 [^harkaway]: Damn...I should read more Nick Harkaway.
 [^broken-earth-vs-cosmere]: if less complex than a Sandersonian one - essentially just "_do you have The Powah?_"
 [^not-a-fav]: **NOT** a fav, to be clear - I'm just leaning into the slang phrase.
-[^fun-fact]: A "fun" fact: the topic of current reads came up at the gym, and I mentioned I was reading this. A dude said "_I'm in California because the author offered me a job_"; a woman said "_I'm in California because his fan harrassed me on the Internet until I had to move. Have you heard of Gamergate?_". So, yeah - I'm never giving money to him, or recommending him without caveats, let's put it that way.
+[^fun-fact]: A "fun" fact: the topic of current reads came up at the gym, and I mentioned I was reading this. A dude said "_I'm in California because the author offered me a job_"; a woman said "_I'm in California because his fan harrassed me on the Internet until I had to move. Have you heard of Gamergate?_". So, yeah - I'm never giving money to him, or recommending him without caveats, let's put it that way. EDIT: in late-2026, when Yud's cult are driving AI regulation in increasingly insane directions, and the LessWrong community are hand-wringing over whether it's morally-defensible to censure an [admitted-rapist](https://bsky.app/profile/ilex-ulmus.bsky.social/post/3n5as6wql5222), this year-ago perspective feels charmingly-naïve. 
+[^scholomance-recommendation]: EDIT LATE 2026: [found it](https://mastodon.social/@glyph/114195866495038515)!
